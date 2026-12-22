@@ -4,31 +4,217 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jim's Delhi Club | Indian Street Food</title>
+    <meta name="description" content="Discover Indian street food and creative fusion at Jim's Delhi Club in Dundee, Scotland.">
+    <title>Jim's Delhi Club | Indian Street Food in Dundee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-    <header>
-        <nav class="navbar">
-            <div class="logo">Jim's Delhi Club</div>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="#home" class="logo">JIM'S <span>DELHI CLUB</span></a>
 
-            <ul class="nav-links">
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="#about">Our Story</a></li>
                 <li><a href="#menu">Menu</a></li>
                 <li><a href="#visit">Visit Us</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="nav-contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section id="home">
-            <h1>Welcome to Jim's Delhi Club</h1>
-            <p>A Taste of Delhi, Reimagined.</p>
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <p class="eyebrow">INDIAN STREET FOOD · DUNDEE</p>
+                <h1>A Taste of Delhi,<br>Reimagined.</h1>
+                <p class="hero-description">
+                    Big flavours, creative combinations and the spirit
+                    of Indian street food.
+                </p>
+                <a href="#menu" class="primary-button">Explore Our Menu</a>
+            </div>
+        </section>
+
+        <section class="about section-padding container" id="about">
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85"
+                    alt="Indian food served with spices"
+                    class="safe-image">
+            </div>
+
+            <div class="about-content">
+                <p class="eyebrow">OUR STORY</p>
+                <h2>Street Food Spirit.<br>Delhi Soul.</h2>
+                <p>
+                    Jim's Delhi Club brings inspiration from the lively
+                    streets of India into a creative food experience.
+                    Expect bold flavours, comforting favourites and
+                    exciting fusion ideas.
+                </p>
+                <p>
+                    Our aim is to make every visit memorable through
+                    flavour, personality and a welcoming atmosphere.
+                </p>
+                <a href="#visit" class="text-link">Come and find us →</a>
+            </div>
+        </section>
+
+        <section class="menu-section section-padding" id="menu">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">GOOD FOOD, BIG FLAVOURS</p>
+                    <h2>Explore the Menu</h2>
+                    <p>
+                        A taste of Indian street food with a creative twist.
+                    </p>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=85"
+                            alt="Indian butter chicken dish"
+                            class="safe-image">
+                        <div class="menu-card-content">
+                            <h3>Butter Chicken Naanwich</h3>
+                            <p>
+                                A fusion-style idea bringing rich Indian
+                                flavours together with naan.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=85"
+                            alt="Indian curry with spices"
+                            class="safe-image">
+                        <div class="menu-card-content">
+                            <h3>Indian Curry</h3>
+                            <p>
+                                Inspired by comforting curries and
+                                traditional Indian spices.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=85"
+                            alt="Indian street food snacks"
+                            class="safe-image">
+                        <div class="menu-card-content">
+                            <h3>Street Food Specials</h3>
+                            <p>
+                                Creative street-food inspired bites
+                                packed with flavour.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="menu-note">
+                    Menu items and availability may change. Please check
+                    the restaurant's latest menu before ordering.
+                </p>
+            </div>
+        </section>
+
+        <section class="visit-section section-padding" id="visit">
+            <div class="container visit-content">
+                <div>
+                    <p class="eyebrow">COME SAY HELLO</p>
+                    <h2>Find Us in Dundee</h2>
+                    <p>
+                        72 Albert Street,<br>
+                        Dundee DD4 6QH,<br>
+                        Scotland
+                    </p>
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=72+Albert+Street+Dundee+DD4+6QH+Scotland"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="primary-button">
+                        Get Directions
+                    </a>
+                </div>
+
+                <div class="visit-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85"
+                        alt="Restaurant dining atmosphere"
+                        class="safe-image">
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section section-padding container" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">STAY CONNECTED</p>
+                <h2>Let's Connect</h2>
+                <p>
+                    Follow the restaurant for updates, food and more.
+                </p>
+                <a
+                    href="https://www.instagram.com/jims_delhi_club/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="primary-button">
+                    Follow on Instagram
+                </a>
+            </div>
+
+            <form id="contact-form" class="contact-form" novalidate>
+                <h3>Send us a message</h3>
+
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your name" required>
+
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+
+                <label for="message">Your message</label>
+                <textarea id="message" name="message" rows="5"
+                    placeholder="Write your message" required></textarea>
+
+                <button type="submit" class="primary-button">
+                    Check Message
+                </button>
+
+                <p id="form-feedback" class="form-feedback"
+                    role="status" aria-live="polite"></p>
+
+                <p class="form-note">
+                    Demo form: it validates your details but does not
+                    send messages to the restaurant.
+                </p>
+            </form>
         </section>
     </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">JIM'S <span>DELHI CLUB</span></a>
+            <p>Indian street food with a creative twist.</p>
+            <p>© <span id="year"></span> Jim's Delhi Club. Website concept.</p>
+        </div>
+    </footer>
 
 </body>
 </html>
